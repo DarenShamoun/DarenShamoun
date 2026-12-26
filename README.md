@@ -84,13 +84,13 @@ This one is the end-to-end digital transformation of a multi-property real estat
 
 ### Pipelined RISC-V processor
 
-> _[Digital-Hardware-Projects](https://github.com/DarenShamoun/Digital-Hardware-Projects) · SystemVerilog_
+> _Digital-Hardware-Projects · SystemVerilog_
 
 A 5-stage pipelined RISC-V CPU built from logic gates up, starting with a full adder, then Karnaugh-mapped decoders, an ALU, a single-cycle core, and finally the pipelined design with a complete hazard unit handling data forwarding, load-use stalls, and control-hazard flushing. Everything was verified in ModelSim and synthesized for FPGA in Quartus.
 
 ### Computer networks in C/C++
 
-> _[Networking-Projects](https://github.com/DarenShamoun/Networking-Projects) · C · C++_
+> _Networking-Projects · C · C++_
 
 Low-level systems networking work, including a multithreaded HTTP server built on a thread pool and bounded buffer, a stop-and-wait reliable-transport protocol over an unreliable socket with handshaking, sequencing, and retransmission, an iterative DNS resolver, and a project where I reverse-engineered an undocumented protocol from packet captures.
 
